@@ -30,6 +30,9 @@ nahraje novou edici, nahraď soubory (název s ročníkem edice), znovu vytvoř 
   z `config.js`, texty pravidel jsou ručně v poli `R`, chování v `B`, otevřené body a úkoly v `O`.
 - `style.css` – společný vzhled, světlý i tmavý režim podle zařízení.
 - `tests/` – `suite.js` (kontroly od začátku do konce) a `fuzz.js` (náhodné průchody průvodcem).
+- `agent/` – podklady pro pilotního agenta v Microsoft 365 Copilot (Agent Builder): pokyny, dovednosti, znalosti,
+  testovací otázky a generátor. Stav a navazující kroky jsou v `agent/PREDANI.md`, postup v `agent/NAVOD.md`.
+  Zdrojem pravdy zůstává web, `agent/zdroj-md/` se z něj generuje (`agent/generator/README.txt`).
 
 ## Styl
 - Texty pro hráče česky, tykání, krátké věty, srozumitelně. Bez emoji.
@@ -53,7 +56,8 @@ nahraje novou edici, nahraď soubory (název s ročníkem edice), znovu vytvoř 
    změně textu, uprav test, ne obráceně. Nová funkce nebo oprava chyby = nový test.
 5. Hotové změny nahraj na `main`. Pull request jen na výslovné přání.
 6. Do repozitáře nepatří screenshoty, výstupy testů ani pomocné soubory. **Výjimka: složka `tests/`**, kde jsou
-   povolené testovací skripty a jejich `package.json`, a složka `rady/` s řády. Dočasné soubory ukládej mimo repozitář (`.gitignore`
+   povolené testovací skripty a jejich `package.json`, složka `rady/` s řády a složka `agent/` s podklady pro
+   agenta v Copilotu (jen textové zdroje a generátor, ne ZIPy ani Word). Dočasné soubory ukládej mimo repozitář (`.gitignore`
    blokuje `*.png` a `node_modules`).
 7. Jména z řádu a od zadavatelky se nepřejmenovávají (například „Změna oddílové příslušnosti“, „Divize“).
 

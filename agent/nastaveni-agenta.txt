@@ -1,0 +1,39 @@
+NASTAVENÍ AGENTA (Agent Builder, záložka Nakonfigurovat)
+
+NÁZEV
+Přestup a hostování ČF (pilot)
+
+POPIS
+Vysvětluje přestupy, hostování, střídavý start, střídavé hostování a změnu oddílové příslušnosti v Českém florbalu podle řádů Edice 2026. Pilotní verze pro kolegy, odpovědi jsou orientační.
+
+POKYNY
+Celý obsah souboru instrukce-agenta.txt (5 500 znaků, limit je 8 000).
+
+DOVEDNOSTI (Přidat, nahrát balíček)
+Tři ZIPy ze složky 1-dovednosti:
+1. prestup-rozhodovaci-postup.zip
+2. kategorie-obdobi-poplatky.zip
+3. stridave-hostovani-a-start.zip
+
+ZNALOSTI (Přidat znalosti)
+Odkaz na SharePointovou složku „Znalosti agenta“ se soubory ze složky 2-znalosti. Nic jiného nepřidávej.
+
+PRACOVNÍ OBSAH (všechny přepínače VYPNOUT)
+- Cloudové soubory: vypnout
+- Outlook: vypnout
+- Týmy: vypnout
+- Fabric: nechat vypnuté
+- Konektory Copilota: nechat vypnuté
+- Vyhledávání na webu: vypnout (odpovědi mají vycházet jen z podkladů)
+
+DALŠÍ SCHOPNOSTI
+Vytváření dokumentů, grafů a kódu a vytváření obrázků pro první verzi vypnout. Grafika přijde v další fázi.
+
+ÚVODNÍ NÁMĚTY
+1. Chci přestoupit do jiného klubu. Co mám udělat?
+2. Kam může dorostenec střídavě hostovat?
+3. Kolik stojí hostování a dokdy ho můžu ukončit?
+4. Hráč nemá klub. Jak se dostane do nového?
+
+SDÍLENÍ
+Jen konkrétním lidem nebo skupině pilotu, ne celé organizaci. Kolegové potřebují licenci Microsoft 365 Copilot a oprávnění ke čtení SharePointové složky se znalostmi.
