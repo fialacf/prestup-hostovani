@@ -13,6 +13,7 @@ Pilotní agent v Copilotu, kterého si kolegové ČF s licencí Microsoft 365 Co
 - Pracovní obsah (Outlook, Týmy, Fabric, Konektory, web) vypnutý, aby agent nehledal v poště a chatech. Cloudové soubory jen s vybranými SharePointovými složkami.
 - Testovací otázky jsou záměrně jiné než vzorové případy v dovednostech a agent je nesmí vidět. Testuje se v chatu v Náhledu, každá otázka v novém chatu, testovací soubor se do Znalostí nikdy nevrací.
 - Do repozitáře patří jen textové zdroje. ZIPy dovedností a Word dokumenty se generují mimo repozitář.
+- **Režim e-mail** (pokyny): na „napiš odpověď“ agent vrátí hotový text e-mailu a zvlášť poznámky pro kontrolu. Agent z Copilotu v Outlooku vidí otevřený e-mail, do okna odpovědi ale text sám nevloží, kolega ho zkopíruje. Odkaz na webového průvodce se v pokynech ani ve znalostech neuvádí, agent odkazuje jen na matriku ČF. Po změně pokynů přepsat Pokyny v Agent Builderu a znalost „Použití a rozsah“ na SharePointu.
 - **Dovednosti a znalosti se zatím neupravují.** Kombinace „přestup → střídavé hostování“ a „přestup → střídavý start“ je pokrytá: PŘ čl. 1.4 c) říká, že tříměsíční čekací doba po přestupu se netýká střídavého hostování ani střídavého startu, a průvodce to tak vyhodnocuje (ověřeno spuštěním). Věta je ve znalostech Možnosti a pravidla i v dovednosti `prestup-rozhodovaci-postup`. Příklady do dovednosti se doplní jen tehdy, když agent v testu odpoví špatně.
 
 ## Stav
